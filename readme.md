@@ -1,5 +1,8 @@
 # Inertia.js Progress
 
+> [!WARNING]
+> This package is abandoned and no longer maintained.
+
 This package adds an [NProgress](https://ricostacruz.com/nprogress/) page loading indicator to your Inertia.js app.
 
 ## Installation
